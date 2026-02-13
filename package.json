@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-x/",
+    "build": "vite build --base=/js_123_romanhavryliuk/",
     "preview": "vite preview"
   },
   "devDependencies": {
